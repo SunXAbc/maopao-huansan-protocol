@@ -1,0 +1,43 @@
+# Local accounts, databases, access tokens, keys, backups, logs, exports
+private/
+pgdata/
+.env
+.env.*
+*.key
+*.pem
+*.p12
+*.pfx
+*.crt
+*.hcb
+*.log
+*.pw
+*.dump
+activation.txt
+public.json
+connection-state.json
+*登录信息*.txt
+*开通码*.txt
+
+# Build products and optional local artwork
+/web/node_modules/
+/web/dist/
+/web/src/game-skin/
+/web/public/game-skin/
+*.bmp
+*.exe
+*.dll
+*.so
+*.dylib
+*.test
+*.zip
+*.tar.gz
+/bin/
+/package/
+/huansancloud
+/coverage.out
+
+# Editors / OS
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

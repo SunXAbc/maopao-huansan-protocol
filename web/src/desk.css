@@ -1,0 +1,596 @@
+.desk {
+  min-width: 0;
+}
+.desk p,
+.game-window p {
+  line-height: 1.7;
+  overflow-wrap: anywhere;
+}
+.desk h2,
+.desk h3,
+.game-window h2,
+.game-window h3 {
+  line-height: 1.55;
+}
+.desk-head,
+.desk-tools,
+.account-line,
+.role-line,
+.role-picker,
+.task-row,
+.play-top,
+.role-choice,
+.progress-actions,
+.plan-total,
+.game-tabs,
+.game-tabs button,
+.file-link,
+.task-options,
+.confirm-buttons,
+.role-scene div {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.desk-head,
+.role-picker,
+.play-top,
+.plan-total {
+  justify-content: space-between;
+}
+.desk-head,
+.role-picker,
+.progress-actions,
+.task-options,
+.confirm-buttons,
+.desk-tools,
+.role-line,
+.account-line {
+  flex-wrap: wrap;
+}
+.desk-head,
+.role-picker,
+.account-line {
+  padding: 18px 22px;
+}
+.desk-head,
+.desk-tools {
+  border-bottom: 1px solid var(--line);
+}
+.desk-head p,
+.account-line p,
+.role-line p {
+  margin-top: 4px;
+  font-size: 13px;
+}
+.desk .count {
+  margin-left: 4px;
+}
+.desk-empty {
+  padding: 60px 24px 66px;
+  text-align: center;
+  background:
+    linear-gradient(95deg, #fffdf9f7, #fffdf9e8),
+    url('/jiangling.webp') center 54% / cover;
+}
+.desk-empty h2 {
+  font-family: STSong, SimSun, serif;
+  font-size: 22px;
+  color: #203e36;
+  letter-spacing: 0.05em;
+}
+.desk-empty p {
+  margin: 10px 0 22px;
+}
+.desk-empty .row {
+  justify-content: center;
+}
+.desk-crest,
+.seal-avatar,
+.ordinal {
+  display: inline-grid;
+  place-items: center;
+  flex: none;
+}
+.desk-crest {
+  height: 56px;
+  width: 56px;
+  border-radius: 17px;
+  background: #edf0e6;
+  border: 1px solid #dcd9c4;
+  color: #236452;
+  margin-bottom: 18px;
+}
+.desk-crest svg {
+  width: 27px;
+  height: 27px;
+}
+.desk-tools {
+  padding: 14px 22px;
+  background: #f9fbfa;
+}
+.desk-tools select {
+  width: auto;
+  min-width: 140px;
+}
+.desk-tools .find {
+  flex: 1;
+  max-width: 410px;
+  min-width: 178px;
+}
+.desk-tools .find input {
+  margin: 0;
+}
+.account-block + .account-block {
+  border-top: 1px solid var(--line);
+}
+.account-block {
+  padding-bottom: 14px;
+}
+.account-block .account-line {
+  padding-bottom: 10px;
+}
+.account-block .grow,
+.role-line .grow {
+  min-width: 125px;
+  overflow-wrap: anywhere;
+}
+.seal-avatar {
+  height: 38px;
+  width: 38px;
+  border-radius: 10px;
+  background: #f4ebdb;
+  color: #845530;
+  font:
+    700 19px SimSun,
+    serif;
+}
+.role-line {
+  border-radius: 10px;
+  background: #f6f9f7;
+  margin: 7px 22px 0 70px;
+  padding: 12px 14px;
+}
+.role-line .tag {
+  margin-left: 5px;
+}
+.desk-note {
+  padding: 12px 16px;
+  border-radius: 9px;
+  line-height: 1.65;
+  background: #eef3f0;
+  color: #526d62;
+  font-size: 13px;
+}
+.desk .desk-note.problem,
+.game-window .problem {
+  background: #fff0eb;
+  color: #943f27;
+}
+.file-link {
+  width: fit-content;
+  cursor: pointer;
+  color: var(--green);
+  font-weight: 600;
+  gap: 6px;
+}
+.file-link svg {
+  width: 16px;
+  height: 16px;
+}
+.file-link input[hidden] {
+  display: none;
+}
+.desk .dialog .file-link + p {
+  margin-top: 12px;
+}
+.desk .dialog textarea {
+  resize: vertical;
+  max-height: 35vh;
+}
+.role-choice {
+  flex: 1;
+  min-width: 245px;
+}
+.role-choice label,
+.desk h2 {
+  font-size: 17px;
+  font-weight: 650;
+  color: #193e34;
+}
+.role-choice select {
+  max-width: 450px;
+  width: auto;
+  min-width: 120px;
+  flex: 1;
+}
+.ordinal {
+  background: #e3efe9;
+  border-radius: 8px;
+  width: 27px;
+  height: 27px;
+  color: #175e4d;
+  font-size: 14px;
+  vertical-align: 1px;
+  margin-right: 4px;
+}
+.guide-columns {
+  display: grid;
+  gap: 18px;
+  align-items: start;
+  grid-template-columns: minmax(0, 1.5fr) minmax(312px, 1fr);
+}
+.guide-body {
+  padding: 20px 22px;
+  border: none;
+  margin: 0;
+  min-width: 0;
+}
+.guide-body h3,
+.guide-review h3,
+.flow-progress h3,
+.game-window h3 {
+  margin: 18px 0 10px;
+  font-size: 15px;
+}
+.guide-body h3:first-child,
+.guide-review h3:first-child {
+  margin-top: 0;
+}
+.guide-body small {
+  display: inline;
+  font-weight: 400;
+  font-size: 12px;
+  margin-left: 7px;
+  white-space: normal;
+}
+.plan-presets,
+.play-stats,
+.quiz-buttons {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 9px;
+}
+.plan-presets button,
+.task-name {
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  flex-direction: column;
+  white-space: normal;
+  text-align: left;
+  gap: 4px;
+  min-width: 0;
+}
+.plan-presets button {
+  padding: 13px 14px;
+  background: #faf8f1;
+  border-color: #eae3d4;
+  color: #554325;
+}
+.plan-presets button:hover:not(:disabled) {
+  border-color: #b59b68;
+  background: #f7f1df;
+}
+.plan-presets small,
+.task-name small {
+  margin: 0;
+  font-size: 12px;
+  overflow-wrap: anywhere;
+}
+.task-options {
+  gap: 7px;
+}
+.task-options button {
+  font-size: 13px;
+  min-height: 33px;
+  padding: 6px 10px;
+}
+.task-options button svg {
+  width: 15px;
+  height: 15px;
+}
+.desk .picked,
+.game-window .picked,
+.game-window .picked:disabled {
+  color: #115d49;
+  background: #e5f4eb;
+  border-color: #86b6a6;
+  opacity: 1;
+}
+.ordered-task {
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  margin-bottom: 9px;
+  overflow: hidden;
+}
+.ordered-task.editing {
+  border-color: #9cc6b8;
+}
+.task-row {
+  gap: 4px;
+  padding: 3px 9px 3px 4px;
+}
+.task-name,
+.task-name:hover:not(:disabled) {
+  flex: 1;
+  border: 0;
+  padding: 9px;
+  background: transparent;
+}
+.task-name small {
+  padding-left: 24px;
+}
+.task-fields {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: end;
+  gap: 12px;
+  padding: 12px 16px 16px;
+  background: #f7faf8;
+  border-top: 1px solid #e3ece6;
+}
+.task-fields p,
+.guide-review p,
+.flow-progress p,
+.game-window p {
+  font-size: 13px;
+}
+.guide-body .desk-note {
+  margin-top: 16px;
+}
+.start-results {
+  display: grid;
+  gap: 5px;
+  max-height: 216px;
+  overflow-y: auto;
+}
+.start-results button {
+  height: auto;
+  padding: 7px 9px;
+  text-align: left;
+  justify-content: flex-start;
+  white-space: normal;
+  font-size: 13px;
+}
+.guide-review {
+  position: sticky;
+  top: 12px;
+}
+.plan-total {
+  margin-top: 16px;
+  padding: 12px;
+  color: #195b49;
+  background: #ecf4ef;
+  border-radius: 9px;
+  font-size: 13px;
+  line-height: 1.6;
+}
+.plan-total b {
+  white-space: nowrap;
+}
+.step-list {
+  padding: 0 6px 0 28px;
+  max-height: 310px;
+  overflow: auto;
+  margin: 12px 0;
+  font-size: 14px;
+}
+.step-list li {
+  padding: 8px 0;
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+  border-bottom: 1px solid #eff2f0;
+}
+.step-list li::marker {
+  color: #428674;
+  font-weight: 600;
+}
+.step-list small {
+  display: block;
+}
+.step-list li.now {
+  font-weight: 650;
+  color: #0b7259;
+}
+.step-list li.passed {
+  opacity: 0.6;
+}
+.guide-review .issues {
+  margin: 15px 0 0;
+}
+.confirm-buttons {
+  margin: 16px 0 10px;
+}
+.confirm-buttons button {
+  flex: auto;
+}
+.progress-actions {
+  align-items: flex-end;
+  margin: 16px 0;
+}
+.progress-actions input {
+  width: 105px;
+}
+.flow-progress .track {
+  margin: 0;
+}
+.playground {
+  min-height: 100dvh;
+  padding: 12px;
+  background: #ecf0ec;
+}
+.game-window {
+  max-width: 520px;
+  margin: 0 auto;
+  gap: 12px;
+  padding: 0 0 24px;
+}
+.play-top {
+  padding: 8px 4px;
+}
+.play-top b {
+  font-size: 17px;
+  letter-spacing: 0.02em;
+}
+.play-top p {
+  margin-top: 3px;
+}
+.role-scene {
+  border-radius: 14px;
+  background:
+    linear-gradient(90deg, #112c27e8, #112c2777 57%, #2220),
+    url('/chibi.webp') center 52% / cover;
+  color: #fffae9;
+  min-height: 155px;
+  padding: 18px;
+}
+.role-scene span {
+  color: #efd2a3;
+  font-size: 12px;
+  letter-spacing: 0.15em;
+}
+.role-scene h1 {
+  font:
+    700 28px KaiTi,
+    SimSun,
+    serif;
+  margin: 10px 0 4px;
+  overflow-wrap: anywhere;
+  color: inherit;
+}
+.role-scene p {
+  color: #f9ebcc;
+}
+.role-scene div {
+  font-size: 13px;
+  gap: 5px;
+  margin-top: 10px;
+}
+.role-scene svg {
+  width: 16px;
+  height: 16px;
+}
+.game-tabs {
+  gap: 5px;
+}
+.game-tabs button {
+  flex: 1;
+  gap: 4px;
+  padding: 8px 3px;
+  font-size: 13px;
+}
+.game-tabs svg {
+  width: 16px;
+}
+.game-window .card h2 {
+  font-size: 16px;
+}
+.game-window .card p,
+.play-stats,
+.game-window .quiz-buttons {
+  margin: 10px 0;
+}
+.play-stats > div {
+  padding: 10px 12px;
+  border-radius: 8px;
+  background: #f4f7f5;
+  overflow-wrap: anywhere;
+}
+.play-stats svg {
+  width: 16px;
+  height: 16px;
+}
+.play-stats b {
+  display: block;
+  font-size: 16px;
+  margin-top: 4px;
+}
+.game-window .pad {
+  padding: 16px;
+}
+.game-window .desk-head {
+  padding: 12px 16px;
+}
+.play-maps {
+  max-height: 280px;
+  overflow: auto;
+}
+.quiz-buttons button {
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+@media (max-width: 1080px) {
+  .guide-columns {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .guide-review {
+    position: static;
+  }
+  .role-line {
+    margin-left: 22px;
+  }
+  .role-choice {
+    flex-basis: 100%;
+  }
+}
+@media (max-width: 630px) {
+  .desk-head,
+  .account-line,
+  .role-picker,
+  .desk-tools,
+  .guide-body {
+    padding: 14px;
+  }
+  .desk-empty {
+    padding: 36px 15px;
+  }
+  .desk-head .row,
+  .role-picker .row {
+    flex-wrap: wrap;
+  }
+  .role-line {
+    margin: 5px 12px;
+    padding: 11px;
+    gap: 7px;
+  }
+  .role-line .grow {
+    flex-basis: 60%;
+  }
+  .desk .role-line button,
+  .desk .account-line button {
+    padding: 4px 7px;
+    font-size: 13px;
+  }
+  .role-choice {
+    min-width: 0;
+    flex-wrap: wrap;
+  }
+  .role-choice select {
+    flex-basis: 100%;
+    width: 100%;
+    max-width: 100%;
+  }
+  .task-options button {
+    padding: 6px;
+  }
+  .plan-presets button {
+    padding: 9px;
+  }
+  .desk .task-fields {
+    padding: 10px;
+  }
+  .guide-body h3 small {
+    display: block;
+    margin-left: 0;
+  }
+  .desk .confirm-buttons button {
+    width: 100%;
+  }
+  .desk-tools .find {
+    max-width: 100%;
+  }
+  .desk-tools select {
+    min-width: 94px;
+  }
+}

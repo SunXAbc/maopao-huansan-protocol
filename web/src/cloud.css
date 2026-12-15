@@ -1,0 +1,740 @@
+.access {
+  display: grid;
+  grid-template-columns: minmax(390px, 47%) 1fr;
+  min-height: 100dvh;
+  background: #fbfcfa;
+}
+.cover {
+  position: relative;
+  background: #122d2b;
+  color: #fffaec;
+  isolation: isolate;
+  overflow: hidden;
+  padding: clamp(32px, 5.9vh, 80px) 0 0 11.5%;
+  min-height: 620px;
+}
+.story-art,
+.story-art img,
+.cover::after {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+.story-art {
+  z-index: -2;
+}
+.story-art img {
+  object-fit: cover;
+  object-position: 54% 50%;
+}
+.cover::after {
+  z-index: -1;
+  content: '';
+  background:
+    linear-gradient(156deg, #031d1b5c, transparent 48%),
+    linear-gradient(180deg, #111f2129, #0c262639 28%, transparent 47%);
+}
+.access .brand {
+  display: flex;
+  gap: 13px;
+  position: relative;
+  padding: 0;
+  font-size: 20px;
+}
+.access .brand small {
+  display: block;
+  color: #e3cfab;
+  font-size: 10px;
+  letter-spacing: 2.6px;
+}
+.covertext {
+  position: absolute;
+  top: 18%;
+  text-shadow: 0 2px 9px #041b19aa;
+}
+.kicker {
+  font-size: 13px;
+  display: flex;
+  align-items: center;
+  color: #eac68d;
+  letter-spacing: 0.34em;
+  gap: 15px;
+}
+.kicker:before {
+  content: '';
+  width: 48px;
+  height: 8px;
+  background:
+    linear-gradient(#d6ac6e, #d6ac6e) left center / 100% 1px no-repeat,
+    linear-gradient(45deg, transparent 24%, #eac68d 25% 75%, transparent 76%) right center / 7px 7px no-repeat;
+  clip-path: polygon(0 0, 84% 0, 84% 48%, 92% 0, 100% 50%, 92% 100%, 84% 52%, 84% 100%, 0 100%);
+}
+.covertext h1 {
+  display: flex;
+  align-items: center;
+  margin: clamp(12px, 2vh, 23px) 0 clamp(10px, 1.7vh, 18px) -0.05em;
+  font-family: 'STKaiti', 'KaiTi', 'Kaiti SC', 'Songti SC', SimSun, serif;
+  font-size: clamp(38px, min(4.6vw, 7.6vh), 86px);
+  letter-spacing: 0.02em;
+  font-weight: 400;
+  line-height: 1.15;
+  color: #fff2d4;
+}
+.chapter-seal {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  writing-mode: vertical-rl;
+  font-size: 0.29em;
+  height: 2.66em;
+  width: 1.43em;
+  margin-left: 0.65em;
+  border: 1px solid #fed08e;
+  border-radius: 3px;
+  box-shadow: 0 0 0 2px #a23421;
+  color: #ffebbf;
+  background: #a23421;
+  letter-spacing: 0.05em;
+  text-shadow: none;
+  transform: rotate(-3deg);
+}
+.covertext p {
+  font-family: 'Songti SC', STSong, SimSun, serif;
+  font-size: clamp(15px, min(1.38vw, 2.4vh), 25px);
+  color: #f2dfbf;
+  letter-spacing: 0.13em;
+  line-height: 1.8;
+}
+@media (min-aspect-ratio: 19/10) {
+  .story-art img {
+    object-position: 55% 40%;
+  }
+  .covertext {
+    top: 17%;
+  }
+  .cover::after {
+    background: linear-gradient(170deg, #041e1cb3, #0b1f1e80 27%, transparent 55%);
+  }
+}
+@media (max-aspect-ratio: 5/4) {
+  .story-art img {
+    object-position: 66% center;
+  }
+}
+.accessform {
+  display: grid;
+  place-items: center;
+  padding: 38px 20px;
+  background: #fffefa;
+}
+.signin {
+  width: min(390px, 100%);
+  color: #173d36;
+}
+.signin .mark {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--green);
+}
+.mark svg {
+  width: 20px;
+}
+.signin h1 {
+  font-family: 'Songti SC', STSong, SimSun, serif;
+  font-size: 31px;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  margin: 14px 0 8px;
+}
+.signin p {
+  line-height: 1.7;
+}
+.admin-access .signin {
+  color: #502519;
+}
+.admin-access .signin .mark,
+.admin-access .loginfields label {
+  color: #843e2b;
+}
+.admin-access .loginfields .submit {
+  background: #8b3826;
+  border-color: #8b3826;
+  outline-color: #b88148;
+}
+.admin-access .loginfields .submit:hover {
+  background: #712d20;
+}
+.admin-access .loginfields input:focus {
+  border-color: #a95437;
+  box-shadow: 0 0 0 3px rgb(169 84 55 / 10%);
+}
+.loginfields {
+  display: grid;
+  gap: 17px;
+  margin-top: 28px;
+}
+.loginfields label {
+  font-weight: 600;
+  color: #334740;
+}
+.loginfields input {
+  height: 46px;
+  padding: 0 14px;
+  font-weight: 400;
+  border-radius: 8px;
+}
+.password-field {
+  min-width: 0;
+}
+.password-caption {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 2px 10px;
+  margin-bottom: 6px;
+}
+.password-caption span {
+  color: #527066;
+  font-size: 12px;
+  line-height: 1.5;
+}
+.secret {
+  position: relative;
+}
+.password-field .secret input {
+  display: block;
+  padding-right: 48px;
+  margin: 0;
+  color: #223730;
+}
+.secret input::-ms-reveal {
+  display: none;
+}
+.secret button.icon {
+  position: absolute;
+  right: 3px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 40px;
+  height: 100%;
+  min-height: 0;
+  color: #526e65;
+}
+.secret button.icon[aria-pressed='true'] {
+  color: #126652;
+}
+.secret svg {
+  width: 19px;
+  height: 19px;
+}
+.loginfields .submit {
+  height: 47px;
+  font-size: 15px;
+  margin-top: 7px;
+  gap: 12px;
+  background: #155546;
+  border-color: #155546;
+  box-shadow:
+    inset 0 0 0 3px #155546,
+    inset 0 0 0 4px #e3c48461;
+}
+.private {
+  font-size: 12px;
+  color: #7b9088;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  margin-top: 20px;
+}
+.private svg {
+  width: 14px;
+}
+.platform aside nav {
+  position: relative;
+  z-index: 1;
+  overflow: auto;
+  min-height: 0;
+  scrollbar-width: thin;
+}
+.platform .link {
+  font-size: 13px;
+  color: #15715c;
+}
+.platform .brand small {
+  letter-spacing: 1.4px;
+  white-space: nowrap;
+  font-size: 9px;
+}
+.platform .seal {
+  flex: none;
+}
+.platform header .link {
+  max-width: 36%;
+  overflow: hidden;
+}
+.avatar {
+  display: inline-grid;
+  place-items: center;
+  width: 29px;
+  height: 29px;
+  background: #e4f1e9;
+  border-radius: 50%;
+  font: 600 13px system-ui;
+  color: #206350;
+  flex: none;
+}
+.noticebar,
+.saved {
+  padding: 14px 18px;
+  border-radius: 8px;
+  color: #916521;
+  background: #fff7e5;
+}
+.saved {
+  background: #eaf6ef;
+  color: #236f5a;
+  margin-top: 16px;
+  overflow-wrap: anywhere;
+}
+.overviewTitle,
+.listrow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+}
+.overviewTitle h2 {
+  font-size: 20px;
+  margin-bottom: 6px;
+}
+.landscape-head {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  background: linear-gradient(105deg, #fcf6e9, #f6e9d3);
+  border: 1px solid #e3d8c3;
+  border-radius: 12px;
+  min-height: clamp(124px, 10.5vw, 164px);
+  padding: 21px 28px;
+  gap: 22px;
+  justify-content: flex-start;
+}
+.landscape-head::before {
+  content: '';
+  position: absolute;
+  right: 0;
+  top: 0;
+  height: 100%;
+  aspect-ratio: 4.13;
+  max-width: 64%;
+  pointer-events: none;
+  z-index: -1;
+  mask-image: linear-gradient(90deg, transparent, black 36%);
+  background: url('/jiangling.webp') right 58% / cover no-repeat;
+}
+.landscape-head h2,
+.welcome .intro h3 {
+  color: #203b31;
+  font-family: 'Songti SC', STSong, SimSun, serif;
+  letter-spacing: 0.07em;
+  font-weight: 700;
+  font-size: 24px;
+}
+.landscape-head p {
+  color: #505e50;
+}
+.numbers,
+.dashboard,
+.offers,
+.profilegrid {
+  display: grid;
+  gap: 18px;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+.measure {
+  padding: 20px 22px;
+}
+.measure .row {
+  color: #516d65;
+}
+.measure svg,
+.bar > svg,
+.flexrow > svg {
+  width: 20px;
+  color: #277b67;
+}
+.measure strong {
+  display: block;
+  font-size: 30px;
+  margin: 9px 0 4px;
+  font-variant-numeric: tabular-nums;
+}
+.measure p {
+  font-size: 12px;
+}
+.dashboard {
+  grid-template-columns: 1.1fr 1fr;
+}
+.bars {
+  padding: 24px 17px 20px;
+  display: flex;
+  justify-content: space-around;
+  align-items: end;
+  gap: 5px;
+  height: 224px;
+  background: repeating-linear-gradient(0deg, #eff3ef 0 1px, transparent 1px 40px) center / 88% 160px no-repeat;
+}
+.bars > div {
+  display: grid;
+  place-items: center;
+  gap: 9px;
+  font-size: 12px;
+  color: #3b6256;
+}
+.bars span {
+  background: #68a68f;
+  border-radius: 4px 4px 0 0;
+  width: clamp(15px, 2.4vw, 42px);
+}
+.bars > div:last-child span {
+  background: #1f725d;
+}
+.gauges {
+  display: grid;
+  gap: 22px;
+  font-size: 13px;
+  margin-top: 5px;
+}
+.track {
+  margin-top: 10px;
+  border-radius: 6px;
+  height: 7px;
+  overflow: hidden;
+  background: #ecf1ee;
+}
+.track > div {
+  background: #2b816c;
+  border-radius: 6px;
+  height: 100%;
+}
+.listrow {
+  padding: 14px 21px;
+  font-size: 13px;
+}
+.listrow + .listrow {
+  border-top: 1px solid #f1f4f2;
+}
+.flexrow,
+.tools {
+  flex-wrap: wrap;
+}
+.tools {
+  padding: 16px 20px;
+}
+.tools select {
+  width: auto;
+}
+.searchField {
+  display: flex;
+  position: relative;
+  min-width: 140px;
+  width: min(280px, 100%);
+}
+.searchField svg {
+  position: absolute;
+  left: 10px;
+  top: 8px;
+  width: 16px;
+  color: #748d83;
+}
+.searchField input {
+  padding-left: 33px;
+}
+.platform table {
+  width: 100%;
+  font-size: 13px;
+  text-align: left;
+  white-space: nowrap;
+}
+.platform table td {
+  padding-block: 14px;
+}
+.platform table td.detail {
+  white-space: normal;
+  min-width: 190px;
+  overflow-wrap: anywhere;
+}
+.sub {
+  display: block;
+  margin-top: 5px;
+  max-width: 160px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.problem,
+.sub.problem {
+  color: #b24b34;
+}
+.tag.danger {
+  background: #fbeeea;
+  color: #ac5038;
+}
+.offers {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 295px), 1fr));
+}
+.offers .card {
+  display: flex;
+  flex-direction: column;
+}
+.offers .pad {
+  flex: 1;
+}
+.offerstat {
+  justify-content: space-between;
+}
+.offerstat b {
+  font-size: 18px;
+  color: #205c4d;
+}
+.chips {
+  margin: 22px 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.chips span {
+  padding: 5px 9px;
+}
+.profilegrid b {
+  display: block;
+  font-size: 16px;
+  margin-top: 9px;
+}
+.redeem {
+  max-width: 530px;
+  margin-bottom: 12px;
+}
+.platform .dialog {
+  width: min(565px, 100%);
+  text-align: left;
+}
+.platform .dialog .fields {
+  margin: 0;
+  gap: 14px 19px;
+}
+.dialog .checks {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  background: var(--soft);
+  border-radius: 8px;
+  padding: 13px 15px;
+}
+.dialog .checks label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.dialog .checks input {
+  margin: 0;
+}
+.dialog label textarea {
+  margin-top: 6px;
+}
+.dialog textarea[readonly] {
+  font:
+    14px/1.7 Consolas,
+    monospace;
+}
+.platform .actions {
+  flex-wrap: wrap;
+}
+@media (max-width: 1120px) {
+  .measure {
+    padding: 16px;
+  }
+  .numbers,
+  .dashboard {
+    gap: 12px;
+  }
+  .platform nav button {
+    gap: 9px;
+  }
+  .platform .brand small {
+    letter-spacing: 1px;
+  }
+}
+@media (max-width: 980px) {
+  .platform nav {
+    flex: 1;
+    justify-content: start;
+    gap: 5px;
+  }
+  .platform nav button,
+  .platform nav button:hover:not(:disabled) {
+    padding: 8px 11px;
+    flex: none;
+  }
+  .platform aside {
+    max-width: 100vw;
+  }
+  .platform .brand {
+    flex-shrink: 0;
+  }
+  .cover {
+    padding-left: 9%;
+  }
+  .landscape-head {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+    padding: 17px 20px;
+  }
+  .profilegrid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+@media (max-width: 790px) {
+  .access {
+    display: block;
+    background: white;
+  }
+  .cover {
+    min-height: clamp(112px, 30vw, 162px);
+    display: flex;
+    align-items: center;
+    background: #f5e7ce;
+    color: #1f3b31;
+    padding: 16px 6%;
+  }
+  .access .brand {
+    font-size: 17px;
+    gap: 9px;
+  }
+  .access .brand small {
+    color: #685235;
+    font-size: 8px;
+    letter-spacing: 1.5px;
+  }
+  .covertext {
+    display: none;
+  }
+  .story-art img {
+    object-position: 64% 50%;
+  }
+  .cover::after {
+    background: linear-gradient(90deg, #f9eedcf0, #f9eedc96 36%, transparent 62%);
+  }
+  .accessform {
+    padding: 33px 24px;
+  }
+  .signin h1 {
+    font-size: 24px;
+  }
+  .dashboard {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .numbers {
+    grid-template-columns: 1fr 1fr;
+  }
+  .platform header {
+    gap: 12px;
+    padding: 0 15px;
+  }
+  .platform .stack {
+    gap: 14px;
+  }
+  .platform .pad {
+    padding: 16px;
+  }
+  .platform .tools {
+    padding: 14px;
+  }
+  .searchField {
+    flex-grow: 1;
+  }
+  .platform .listrow {
+    padding: 12px 15px;
+  }
+  .platform .bar {
+    padding-inline: 14px;
+  }
+  .platform .bar h2 {
+    font-size: 15px;
+  }
+  .platform .actions {
+    padding: 12px;
+    gap: 7px;
+  }
+}
+@media (max-width: 560px) {
+  .landscape-head {
+    padding: 16px;
+  }
+  .landscape-head::before {
+    mask-image: linear-gradient(90deg, transparent 5%, #0003 34%, black 80%);
+  }
+  .landscape-head h2,
+  .welcome .intro h3 {
+    font-size: 20px;
+  }
+  .landscape-head p {
+    font-size: 12px;
+    max-width: 195px;
+  }
+  .platform header .tag,
+  .platform header .avatar {
+    display: none;
+  }
+  .platform header h1 {
+    font-size: 17px;
+  }
+  .platform .bar {
+    flex-wrap: wrap;
+  }
+  .platform .bar h2 {
+    overflow-wrap: anywhere;
+  }
+  .platform .measure {
+    padding: 14px;
+  }
+  .measure strong {
+    font-size: 24px;
+  }
+  .platform .listrow {
+    flex-wrap: wrap;
+    gap: 9px;
+  }
+  .platform .dialog .fields {
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+  }
+  .dialog .checks {
+    grid-template-columns: 1fr 1fr;
+  }
+  .profilegrid b {
+    font-size: 14px;
+  }
+  .platform .overlay {
+    padding: 7px;
+  }
+  .signin .loginfields {
+    gap: 14px;
+  }
+  .searchField {
+    width: 100%;
+  }
+  .platform .dialog {
+    max-height: 94dvh;
+  }
+  .platform .actions button {
+    padding: 0 9px;
+  }
+}
